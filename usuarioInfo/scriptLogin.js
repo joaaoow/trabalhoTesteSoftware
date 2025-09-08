@@ -1,4 +1,4 @@
-document.geteElementById("loginForm").addEventListener("submit", function(event){
+document.getElementById("loginForm").addEventListener("submit", function(event){
     event.preventDefault(); //Impede o envião padrão do formulário
 
     //Definindo as variáveis necessárias 
@@ -18,7 +18,7 @@ document.geteElementById("loginForm").addEventListener("submit", function(event)
 document.getElementById("cadastreSe").addEventListener("click", function(event){
     event.preventDefault();
     alert("Redirecionando para a página de cadastro...");
-    window.location.href = "cadastrar.html"; //Redireciona para a página de cadastro
+    window.location.href = "cadastro.html"; //Redireciona para a página de cadastro
 });
 
 document.getElementById("esqueceuSenha").addEventListener("click", function(event){
