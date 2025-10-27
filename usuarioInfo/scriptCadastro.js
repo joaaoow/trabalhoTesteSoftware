@@ -18,5 +18,5 @@ form.addEventListener("submit", function(event) {
 loginLink.addEventListener("click", function(event) {
     event.preventDefault();
     alert("Redirecionando para a página de login...");
-    window.location.href = "telaLogin.html"; //Redireciona para a página de login
+    window.location.href = "index.html"; //Redireciona para a página de login
   });
